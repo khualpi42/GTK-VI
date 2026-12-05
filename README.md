@@ -1,19 +1,25 @@
-# GTK-VI
+# GTK-VI — Godot 4 school-adventure prototype
 
-GTK-VI is a beginner-friendly Godot 4 game prototype with an in-game phone UI.
+GTK-VI is a small, offline 3D game starter. It includes a walkable school campus, a simple player character, a drivable yellow school cart, and an in-game phone with story, friends, room-code, and pretend text apps.
 
-## Included in this starter
-- Phone-style menu with Home, Friends, Host, Story, and Texts apps
-- Nickname-only local friends list
-- Demo room-code generator
-- Short, choice-based school story
-- Local-only pretend text chat
+## Run the game
+1. Install **Godot 4** from https://godotengine.org/download/.
+2. On this GitHub page, choose **Code → Download ZIP**, then unzip the download.
+3. Open Godot and choose **Import**.
+4. Select the unzipped `GTK-VI` folder (the one containing `project.godot`).
+5. Open the project and press **F6** or **F5**.
 
-## Open and run
-1. Install Godot 4 from https://godotengine.org/download/.
-2. Download this repository (GitHub's **Code → Download ZIP**) and unzip it.
-3. In Godot, choose **Import**, select the folder containing `project.godot`, and open it.
-4. Press **F6** or **F5** to run.
+## Controls
+- **WASD** or **arrow keys** — walk around; when in the cart, drive and steer.
+- **Space** — jump.
+- **E** — get into or out of the yellow cart (stand close to it first).
+- **Tab** or **P** — open/close the in-game phone.
 
-## Important prototype limits and safety
-The friend list, room codes, and texts are only a local demo. They do not connect to real people, save permanently, or provide online multiplayer. Don't enter personal information. Before adding real accounts, online chat, or friend invites, get a parent/guardian involved; a real online service needs secure sign-in, privacy protections, moderation, blocking/reporting, and a server. This starter is offline and designed around friendly, non-violent story play.
+## Phone apps
+- **Friends** — add temporary nicknames to a local demo list.
+- **Host** — generate a pretend room code and open story mode.
+- **Story** — play a short choice-based story about helping a school club.
+- **Texts** — enter pretend messages that exist only for the current game session.
+
+## Important limits and safety
+This prototype is **offline**. Friends, room codes, and texts do not connect to real people, are not saved permanently, and cannot be used for online multiplayer. Don't enter personal information. Before adding accounts, online messaging, or friend invites, ask a parent or guardian to help. A real online service needs secure sign-in, privacy protections, moderation, blocking/reporting, and a server. The game focuses on friendly, non-violent story play.
