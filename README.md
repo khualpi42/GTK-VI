@@ -1,13 +1,12 @@
-# GTK-VI — Browser School Adventure
+# GTK-VI — 3D School Adventure
 
-A small browser-playable school adventure prototype. Open the deployed GitHub Pages link to play; no Godot installation is needed.
+A small, browser-playable 3D campus exploration game. Open the GitHub Pages site to play; no Godot installation is needed. The web version uses Three.js from a CDN, so it needs an internet connection.
 
 ## Controls
-- **WASD / arrow keys** — walk or steer/drive the yellow cart
+- **WASD / arrow keys** — walk or drive/steer the yellow car
 - **Space** — jump
-- **E** — get into or out of the yellow cart (stand close first)
+- **E** — enter or exit the car (walk close first)
 - **Tab / P** — open or close the in-game phone
+- **Drag the mouse** — orbit the camera; scroll to zoom
 
-The Friends, Host, and Texts phone screens are local-only demos, not online services.
-
-The original Godot 4 project files remain in this repository; the browser version is `index.html`.
+Explore the school, court, garden, and clubhouse. Friends, room codes, and texts are offline-only demo features. The original Godot 4 project files are also included.
